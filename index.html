@@ -1,0 +1,1642 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#04100d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data: https://everyayah.com https://android.quran.com https://www.searchtruth.com; connect-src 'none'; base-uri 'none'; form-action 'self' https://wa.me https://api.whatsapp.com; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests;">
+<meta http-equiv="Cross-Origin-Opener-Policy" content="same-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()">
+<meta name="format-detection" content="telephone=no">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="منصة الخير والعطاء | رمضان شهر الرحمة">
+<meta property="og:description" content="منصة خيرية متكاملة للمبادرات الرمضانية: بلح باللبن، شنط رمضان، وجبات إفطار، ختمة القرآن والأذكار.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+<title>منصة الخير والعطاء | رمضان شهر الخير</title>
+<style>
+:root{
+  --bg:#040d0a;
+  --bg-2:#071913;
+  --surface:rgba(255,250,240,.035);
+  --surface-strong:rgba(255,250,240,.065);
+  --line:rgba(232,185,84,.22);
+  --line-soft:rgba(255,250,240,.10);
+  --emerald:#0d382c;
+  --emerald-2:#155845;
+  --gold:#e8b954;
+  --gold-hi:#fff0bd;
+  --gold-dim:#b98b2d;
+  --text:#f7f2e7;
+  --muted:#b7c4bd;
+  --wa:#1c9c52;
+  --wa-2:#28c46b;
+  --insta:#7c4dff;
+  --orange:#f47721;
+  --maxw:1040px;
+}
+
+body.light-theme{
+  --bg:#faf6ee;
+  --bg-2:#f1eadb;
+  --surface:rgba(13,56,44,.03);
+  --surface-strong:rgba(13,56,44,.06);
+  --line:rgba(13,56,44,.16);
+  --line-soft:rgba(13,56,44,.10);
+  --text:#16241e;
+  --muted:#51635b;
+  --gold-hi:#0d382c;
+  --gold:#b58428;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Tahoma,"Segoe UI",system-ui,Arial,sans-serif;
+  background:
+    radial-gradient(ellipse 90% 42% at 50% -10%, rgba(232,185,84,.18), transparent 65%),
+    radial-gradient(circle at 8% 30%, rgba(21,88,69,.28), transparent 45%),
+    radial-gradient(circle at 92% 72%, rgba(232,185,84,.08), transparent 50%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 50%, var(--bg) 100%);
+  color:var(--text);
+  line-height:1.85;
+  font-size:15.5px;
+  min-height:100vh;
+  overflow-x:hidden;
+
+}
+input, textarea, select{
+  -webkit-user-select:text;
+  -moz-user-select:text;
+  user-select:text;
+}
+
+.lattice{
+  position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.045;
+  background-image:
+    repeating-linear-gradient(60deg, rgba(255,240,189,.7) 0 1px, transparent 1px 42px),
+    repeating-linear-gradient(-60deg, rgba(255,240,189,.7) 0 1px, transparent 1px 42px);
+}
+.progress-track{position:fixed;top:0;left:0;width:100%;height:3px;background:rgba(255,255,255,.06);z-index:120}
+.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--gold-dim),var(--gold),var(--wa));transition:width .14s ease;opacity:.92}
+
+/* Top Platform Navigation Bar */
+.nav-wrap{
+  position:sticky;top:0;z-index:90;
+  background:rgba(4,13,10,.82);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+body.light-theme .nav-wrap{background:rgba(250,246,238,.9)}
+.nav-inner{
+  max-width:var(--maxw);margin:0 auto;padding:12px 18px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.brand{
+  display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold-hi);font-weight:bold;font-size:16px;
+}
+.brand-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.nav-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:13.5px;transition:color .15s}
+.nav-links a:hover{color:var(--gold-hi)}
+.nav-actions{display:flex;align-items:center;gap:8px}
+
+.pill-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--text);
+  border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:bold;
+  cursor:pointer;font-family:inherit;text-decoration:none;transition:all .16s ease;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.pill-btn:hover{border-color:var(--gold);background:var(--surface-strong)}
+.pill-btn.primary{
+  background:linear-gradient(135deg,var(--wa-2),var(--wa));border-color:transparent;color:#fff;
+}
+.pill-btn.gold{
+  background:linear-gradient(135deg,var(--gold),var(--gold-dim));border-color:transparent;color:#081c16;
+}
+
+/* Open Editorial Sections (NO boxed cards) */
+.container{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:0 18px}
+.band{
+  padding:52px 0;
+  border-bottom:1px solid var(--line-soft);
+}
+.band.tight{padding:34px 0}
+.band.tinted{
+  background:linear-gradient(180deg, rgba(13,56,44,.22) 0%, rgba(13,56,44,.06) 100%);
+  border-top:1px solid var(--line-soft);
+  border-bottom:1px solid var(--line);
+}
+body.light-theme .band.tinted{background:rgba(13,56,44,.04)}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:bold;
+  color:var(--gold);letter-spacing:.3px;margin-bottom:10px;
+}
+.hero{
+  padding:64px 0 48px;text-align:center;
+  border-bottom:1px solid var(--line);
+}
+.hero h1{
+  margin:8px auto 14px;max-width:780px;
+  font-size:clamp(30px,5.6vw,50px);line-height:1.3;
+  background:linear-gradient(180deg, var(--gold-hi) 0%, var(--gold) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+body.light-theme .hero h1{
+  background:linear-gradient(180deg, #0d382c 0%, #1c6b53 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero p.lead{
+  margin:0 auto;max-width:640px;font-size:17px;color:var(--muted);
+}
+.hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn-lg{
+  padding:13px 28px;border-radius:999px;font-size:15px;font-weight:bold;
+  text-decoration:none;border:0;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:8px;transition:transform .16s ease, opacity .16s ease;
+}
+.btn-lg:hover{transform:translateY(-2px)}
+.btn-wa{background:linear-gradient(135deg,var(--wa-2),var(--wa));color:#fff;box-shadow:0 12px 30px rgba(28,156,82,.35)}
+.btn-outline{background:transparent;color:var(--text);border:1.5px solid var(--line)}
+
+/* Ticker Status Bar */
+.status-strip{
+  margin:30px auto 0;max-width:760px;padding:10px 18px;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+  font-size:13.5px;color:var(--gold-hi);
+}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#39e584;box-shadow:0 0 10px #39e584}
+
+/* Minimal Countdown Row */
+.cd-row{
+  display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:28px;
+}
+.cd-unit{text-align:center;min-width:70px}
+.cd-num{display:block;font-size:clamp(28px,4vw,38px);font-weight:bold;color:var(--gold-hi);line-height:1.1}
+.cd-lbl{font-size:12px;color:var(--muted)}
+
+/* Section Heading */
+.sec-head{margin-bottom:24px}
+.sec-head h2{margin:0 0 6px;font-size:clamp(22px,3.6vw,30px);color:var(--gold-hi)}
+.sec-head p{margin:0;color:var(--muted);max-width:680px}
+
+/* Open Editorial Rows (No Cards!) */
+.list-rows{display:flex;flex-direction:column}
+.row-item{
+  display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
+  padding:20px 0;border-bottom:1px solid var(--line-soft);
+}
+.row-item:last-child{border-bottom:0}
+.row-main{display:flex;align-items:flex-start;gap:14px;flex:1;min-width:240px}
+.row-icon{font-size:28px;line-height:1.2}
+.row-title{font-size:17.5px;font-weight:bold;color:var(--text);margin:0 0 2px}
+.row-desc{font-size:14px;color:var(--muted);margin:0}
+.row-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* Payment Channels Strip */
+.pay-row{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding:22px 0;border-bottom:1px solid var(--line);
+}
+.pay-label{font-size:12px;font-weight:bold;color:var(--gold);letter-spacing:.3px;display:block}
+.pay-name{font-size:20px;font-weight:bold;color:var(--text)}
+.pay-meta{font-size:13.5px;color:var(--muted)}
+.pay-number{
+  font-size:22px;font-weight:bold;direction:ltr;letter-spacing:1.1px;color:var(--gold-hi);
+  font-family:monospace;
+}
+.pay-handle{
+  font-size:13.5px;direction:ltr;letter-spacing:.6px;color:var(--muted);font-family:monospace;
+}
+
+/* Form — clean underline / flat platform inputs */
+.form-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;
+}
+.field label{display:block;font-size:12.5px;color:var(--muted);margin-bottom:6px;font-weight:bold}
+.field input,.field select{
+  width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);
+  background:var(--surface);color:var(--text);font-family:inherit;font-size:15px;
+  outline:none;transition:border-color .16s;
+}
+.field select option{background:#0b221b;color:#f7f2e7}
+body.light-theme .field select option{background:#fff;color:#16241e}
+.field input:focus,.field select:focus{border-color:var(--gold)}
+.full{grid-column:1 / -1}
+
+.chip-strip{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.chip{
+  border:1px solid var(--line);background:transparent;color:var(--text);
+  border-radius:999px;padding:7px 15px;font-size:13px;font-weight:bold;
+  cursor:pointer;font-family:inherit;transition:all .15s;
+}
+.chip:hover{border-color:var(--gold)}
+.chip.active{background:var(--gold);color:#081c16;border-color:var(--gold)}
+
+/* Verse Band */
+.verse-band{text-align:center;padding:42px 16px}
+.verse-text{font-size:clamp(20px,3.8vw,28px);font-weight:bold;color:var(--gold-hi);line-height:1.9;max-width:780px;margin:0 auto}
+.verse-ref{font-size:13.5px;color:var(--muted);margin-top:8px}
+
+/* Tasbih Open Counter */
+.tasbih-stage{text-align:center;padding:18px 0}
+.tasbih-num{font-size:clamp(48px,9vw,72px);font-weight:bold;color:var(--gold-hi);line-height:1.1;margin:10px 0}
+
+/* Khatma Progress & Grid */
+.progress-line{width:100%;height:8px;background:var(--surface-strong);border-radius:999px;overflow:hidden;margin:12px 0 18px}
+.progress-line-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--gold),var(--wa-2));transition:width .25s ease}
+.juz-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}
+.juz-item{display:flex;flex-direction:column;gap:3px}
+.juz-btn{
+  border:1px solid var(--line);background:transparent;color:var(--text);
+  border-radius:8px;padding:8px 2px;font-size:13px;font-weight:bold;cursor:pointer;font-family:inherit;
+}
+.juz-btn.done{background:var(--gold);color:#081c16;border-color:var(--gold)}
+.juz-open{
+  border:0;background:transparent;color:var(--muted);font-size:10.5px;cursor:pointer;font-family:inherit;padding:2px 0;
+}
+.juz-open:hover{color:var(--gold-hi)}
+
+/* FAQ Accordion */
+details.faq{padding:16px 0;border-bottom:1px solid var(--line-soft)}
+details.faq summary{
+  cursor:pointer;font-weight:bold;font-size:15.5px;color:var(--text);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;
+}
+details.faq summary::after{content:"+";font-size:20px;color:var(--gold)}
+details.faq[open] summary::after{content:"−"}
+details.faq p{margin:10px 0 0;color:var(--muted);font-size:14.5px}
+
+/* Logs List */
+.log-ul{list-style:none;margin:10px 0 0;padding:0}
+.log-ul li{
+  display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px;
+}
+
+/* Mobile Dock */
+.mobile-dock{
+  position:fixed;bottom:12px;left:50%;transform:translateX(-50%);
+  width:calc(100% - 24px);max-width:480px;z-index:85;
+  display:none;gap:8px;padding:6px;border-radius:999px;
+  background:rgba(4,13,10,.92);border:1px solid var(--line);
+  backdrop-filter:blur(12px);
+}
+body.light-theme .mobile-dock{background:rgba(250,246,238,.95)}
+.mobile-dock a,.mobile-dock button{
+  flex:1;border:0;border-radius:999px;padding:10px 8px;font-size:13px;font-weight:bold;
+  text-decoration:none;text-align:center;cursor:pointer;font-family:inherit;
+}
+
+/* Modals */
+.modal-backdrop{
+  position:fixed;inset:0;z-index:150;background:rgba(4,13,10,.82);
+  backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:16px;
+}
+.modal-backdrop.open{display:flex}
+.modal-panel{
+  background:#0b221b;border:1.5px solid var(--gold);border-radius:20px;
+  padding:24px 20px;max-width:500px;width:100%;max-height:92vh;overflow-y:auto;
+  text-align:center;color:#f7f2e7;
+}
+body.light-theme .modal-panel{background:#fbf7ef;color:#16241e}
+.modal-panel h3{margin:0 0 8px;color:var(--gold-hi);font-size:21px}
+.modal-actions{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+
+/* Quran Viewer */
+.q-img-wrap{
+  margin-top:10px;background:#fdfaf2;border-radius:12px;padding:10px;min-height:240px;
+  max-height:66vh;overflow:auto;-webkit-overflow-scrolling:touch;
+  overscroll-behavior:auto;touch-action:manipulation;
+  display:block;text-align:center;position:relative;cursor:grab;
+}
+.q-img-wrap:active{cursor:grabbing}
+#qModal.q-fullscreen .q-img-wrap{
+  max-height:calc(96vh - 195px);
+}
+.q-stage{
+  display:inline-block;
+  transform-origin:top center;
+  transition:transform .16s ease;
+  min-width:100%;
+}
+.q-hint{
+  font-size:12px;opacity:.82;margin-top:6px;
+  display:flex;justify-content:center;gap:8px;flex-wrap:wrap;
+}
+.q-img{width:100%;max-width:100%;height:auto;border-radius:8px;display:none}
+.q-img.mode-sepia{filter:sepia(55%) contrast(1.06) brightness(.98)}
+.q-img.mode-night{filter:grayscale(100%) invert(100%) brightness(1.1) contrast(1.6)}
+
+/* Toast */
+.toast{
+  position:fixed;top:72px;left:50%;transform:translateX(-50%) translateY(-14px);
+  background:#0d382c;color:#fff0bd;border:1px solid var(--gold);
+  padding:9px 18px;border-radius:999px;font-size:13px;font-weight:bold;
+  z-index:200;opacity:0;pointer-events:none;transition:all .24s ease;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.footer{padding:38px 0 96px;text-align:center;color:var(--muted);font-size:13.5px}
+.footer strong{color:var(--gold-hi)}
+
+@media(max-width:760px){
+  .nav-links{display:none}
+  .mobile-dock{display:flex}
+  .form-grid{grid-template-columns:1fr}
+  .juz-grid{grid-template-columns:repeat(6,1fr)}
+}
+@media(max-width:480px){
+  .juz-grid{grid-template-columns:repeat(5,1fr)}
+  .band{padding:38px 0}
+}
+
+/* === Quran Caramel / Cream / Night Themes & Polish === */
+#qModal .modal-panel{
+  max-width:640px;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  transition:background .25s ease, color .25s ease, border-color .25s ease;
+}
+#qModal.q-theme-caramel .modal-panel{
+  background:linear-gradient(180deg, #f7ecd6 0%, #ebd8b4 100%);
+  border-color:#c49752;
+  color:#382610;
+}
+#qModal.q-theme-caramel h3{ color:#5e3d14; }
+#qModal.q-theme-caramel .q-img-wrap{
+  background:#f0dfc0;
+  border:1px solid #c9a161;
+}
+#qModal.q-theme-caramel .pill-btn{
+  background:rgba(120,78,24,.09);
+  border-color:rgba(120,78,24,.32);
+  color:#422b0e;
+}
+#qModal.q-theme-caramel .pill-btn.active{
+  background:#8a5a1e;
+  color:#fff6e5;
+  border-color:#8a5a1e;
+}
+#qModal.q-theme-night .modal-panel{
+  background:linear-gradient(180deg, #0b1c17 0%, #06110e 100%);
+  border-color:rgba(232,185,84,.6);
+  color:#f5ebd6;
+}
+#qModal.q-theme-night .q-img-wrap{
+  background:#000;
+  border:1px solid rgba(232,185,84,.35);
+}
+#qModal.q-theme-day .modal-panel{
+  background:#fbf7ef;
+  border-color:#c9a65e;
+  color:#1c2d25;
+}
+#qModal.q-theme-day h3{ color:#0d382c; }
+#qModal.q-theme-day .pill-btn{
+  background:rgba(13,56,44,.06);
+  border-color:rgba(13,56,44,.22);
+  color:#0d382c;
+}
+#qModal.q-theme-day .pill-btn.active{
+  background:#0d382c;
+  color:#fff0bd;
+  border-color:#0d382c;
+}
+#qModal.q-fullscreen{ padding:4px; }
+#qModal.q-fullscreen .modal-panel{
+  max-width:98vw; width:98vw; height:96vh; max-height:96vh; border-radius:14px; padding:12px;
+}
+.q-img{
+  width:100%; max-width:100%; height:auto; border-radius:8px; display:none;
+  transition:filter .25s ease, width .2s ease;
+}
+.q-img.mode-day{ filter:none; }
+.q-img.mode-caramel{ filter:sepia(68%) saturate(1.22) contrast(1.06) brightness(.95); background:#f2dfbe; }
+.q-img.mode-night{ filter:grayscale(100%) invert(100%) brightness(1.12) contrast(1.65); background:#fff; }
+.q-bookmark-bar{
+  display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;
+  background:var(--surface-strong); border:1px solid var(--line); border-radius:12px;
+  padding:8px 12px; margin:10px 0 6px; font-size:13px;
+}
+#qModal.q-theme-caramel .q-bookmark-bar{
+  background:rgba(138,90,30,.12); border-color:rgba(138,90,30,.32); color:#422b0e;
+}
+#qModal.q-theme-day .q-bookmark-bar{
+  background:rgba(13,56,44,.06); border-color:rgba(13,56,44,.2); color:#0d382c;
+}
+.bookmark-chip{
+  display:inline-flex; align-items:center; gap:6px; padding:6px 14px; border-radius:999px;
+  background:linear-gradient(135deg, rgba(232,185,84,.22), rgba(181,132,40,.14));
+  border:1px solid var(--gold); color:var(--gold-hi); font-size:13px; font-weight:bold;
+  cursor:pointer; font-family:inherit; margin-top:8px;
+}
+.juz-btn.has-mark{
+  box-shadow:0 0 0 2px var(--gold), inset 0 0 0 1px rgba(255,255,255,.35);
+}
+.q-toolbar{
+  display:flex; gap:6px; justify-content:center; align-items:center; flex-wrap:wrap; margin:8px 0;
+}
+.q-page-input{
+  width:64px; padding:4px 6px; border-radius:8px; border:1px solid var(--line);
+  background:transparent; color:inherit; text-align:center; font-family:inherit; font-weight:bold;
+}
+
+
+.floating-quran-btn{
+  position:fixed;left:18px;bottom:78px;z-index:88;
+  border:1px solid var(--gold);border-radius:999px;
+  padding:11px 18px;font-size:13.5px;font-weight:bold;
+  background:linear-gradient(135deg,var(--gold),var(--gold-dim));
+  color:#081c16;cursor:pointer;font-family:inherit;
+  box-shadow:0 10px 26px rgba(0,0,0,.35);
+  display:inline-flex;align-items:center;gap:7px;
+  transition:transform .16s ease;
+}
+.floating-quran-btn:hover{transform:translateY(-2px)}
+@media(max-width:760px){
+  .floating-quran-btn{bottom:74px;left:12px;padding:10px 15px;font-size:13px}
+}
+
+
+.salawat-top-bar{
+  position:sticky;top:52px;z-index:89;
+  background:linear-gradient(90deg, rgba(13,56,44,.95), rgba(232,185,84,.22), rgba(13,56,44,.95));
+  border-bottom:1px solid var(--gold);
+  color:var(--gold-hi);
+  text-align:center;
+  padding:6px 14px;
+  font-size:13.5px;
+  font-weight:bold;
+  backdrop-filter:blur(10px);
+}
+body.light-theme .salawat-top-bar{
+  background:linear-gradient(90deg, #e9dec6, #f7ecd6, #e9dec6);
+  color:#0d382c;
+}
+
+</style>
+</head>
+<body>
+
+<div class="lattice" aria-hidden="true"></div>
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<header class="nav-wrap">
+  <div class="nav-inner">
+    <a href="#top" class="brand"><span class="brand-dot"></span> منصة الخير والعطاء</a>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="#initiatives">البنود</a>
+      <a href="#donate">التحويل والتأكيد</a>
+      <a href="#khatma">ختمة القرآن</a>
+      <a href="#tasbih">الأذكار</a>
+      <a href="#faq">الأسئلة</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="pill-btn" id="themeBtn" onclick="toggleTheme()">نهاري ☀️</button>
+      <button type="button" class="pill-btn primary" onclick="openAlwaysQuran()">📖 المصحف</button>
+      <button type="button" class="pill-btn gold" onclick="openTasbihModal()">📿 التسابيح</button>
+      <button type="button" class="pill-btn" onclick="openShareModal()">مشاركة 📤</button>
+      <button type="button" class="pill-btn" onclick="confirmExitAction()">خروج 🚪</button>
+    </div>
+  </div>
+</header>
+<div class="salawat-top-bar" id="salawatTopBar" role="region" aria-label="تذكير الصلاة على النبي"> ﷺ صلِّ على النبي — اللهم صلِّ وسلِّم وبارك على سيدنا محمد </div>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">🌙 مبادرة فردية تطوعية رمضانية</div>
+      <h1>منصة الخير والعطاء<br>معًا نصنع أثرًا يدوم</h1>
+      <p class="lead">مكان واحد يجمع مساهمات رمضان للأسر الأكثر احتياجًا، مع ختمة قرآن تفاعلية وعدّاد أذكار يومي — بكل شفافية ويسر.</p>
+
+      <div class="cd-row" id="countdownBox" aria-label="العد التنازلي لرمضان">
+        <div class="cd-unit"><span class="cd-num" id="cdD">--</span><span class="cd-lbl">يوم</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdH">--</span><span class="cd-lbl">ساعة</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdM">--</span><span class="cd-lbl">دقيقة</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdS">--</span><span class="cd-lbl">ثانية</span></div>
+      </div>
+
+      <div class="status-strip">
+        <span class="live-dot"></span>
+        <span>باب المساهمات مفتوح للدفعة الرمضانية — أي مساهمة مهما كانت بسيطة بتفرق</span>
+      </div>
+
+      <div class="hero-cta">
+        <a class="btn-lg btn-wa" href="#donate">ابدأ المساهمة الآن ↓</a>
+        <a class="btn-lg btn-outline" href="#khatma">افتح ختمة القرآن 📖</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prayer Banner -->
+  <section class="band tight tinted">
+    <div class="container" style="text-align:center">
+      <p style="margin:0 auto;max-width:700px;font-size:15.5px">
+        🤍 <strong style="color:var(--gold-hi)">دعوة صادقة من القلب:</strong>
+        الصفحة دي اتعملت لوجه الله وبنية الخير، فلو ساعدتك أو لمست قلبك متنساش تدعي للي عاملها بالتوفيق والستر والرزق الواسع وجبر الخاطر 🤲
+      </p>
+    </div>
+  </section>
+
+  <!-- Initiatives (Open Rows, NO cards) -->
+  <section class="band" id="initiatives">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">أبواب الخير</div>
+        <h2>مساهماتنا في شهر رمضان</h2>
+        <p>بنشتغل على قد اللي ربنا ييسره ويجمعه؛ الجنيه على الجنيه بيكمّل شنطة أو وجبة ويكون سبب في دعوة طيبة.</p>
+      </div>
+      <div class="list-rows">
+        <div class="row-item">
+          <div class="row-main">
+            <span class="row-icon">🍶</span>
+            <div>
+              <h3 class="row-title">بلح باللبن</h3>
+              <p class="row-desc">تجهيز وتوزيع يومي للصائمين وقت الإفطار.</p>
+            </div>
+          </div>
+          <div class="row-actions">
+            <button type="button" class="pill-btn primary" onclick="chooseIntentJump('بلح باللبن')">اختر هذا البند</button>
+          </div>
+        </div>
+        <div class="row-item">
+          <div class="row-main">
+            <span class="row-icon">🛍️</span>
+            <div>
+              <h3 class="row-title">شنط رمضان</h3>
+              <p class="row-desc">مواد غذائية أساسية لتخفيف العبء عن الأسر الأكثر احتياجًا.</p>
+            </div>
+          </div>
+          <div class="row-actions">
+            <button type="button" class="pill-btn primary" onclick="chooseIntentJump('شنطة رمضان')">اختر هذا البند</button>
+          </div>
+        </div>
+        <div class="row-item">
+          <div class="row-main">
+            <span class="row-icon">🍲</span>
+            <div>
+              <h3 class="row-title">وجبات إفطار</h3>
+              <p class="row-desc">وجبات ساخنة ومجهزة بعناية لمستحقيها يوميًا.</p>
+            </div>
+          </div>
+          <div class="row-actions">
+            <button type="button" class="pill-btn primary" onclick="chooseIntentJump('وجبة إفطار')">اختر هذا البند</button>
+          </div>
+        </div>
+        <div class="row-item">
+          <div class="row-main">
+            <span class="row-icon">🤍</span>
+            <div>
+              <h3 class="row-title">صدقة عامة</h3>
+              <p class="row-desc">تُوجَّه للأولوية الأهم وقت التجهيز والتوزيع.</p>
+            </div>
+          </div>
+          <div class="row-actions">
+            <button type="button" class="pill-btn" onclick="chooseIntentJump('صدقة عامة')">اختر هذا البند</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quran Verse -->
+  <section class="verse-band tinted">
+    <div class="container">
+      <div class="verse-text">﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ﴾</div>
+      <div class="verse-ref">[سورة المائدة: 2]</div>
+    </div>
+  </section>
+
+  <!-- Donation Channels & Form (Clean Flat Platform Layout, NO Cards) -->
+  <section class="band" id="donate">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">التحويل والتأكيد</div>
+        <h2>طرق المساهمة المباشرة</h2>
+        <p>حوّل عبر إنستا باي أو أورنج كاش باللي ييسره ربنا، ثم أكّد رسالتك على واتساب في ثوانٍ.</p>
+      </div>
+
+      <!-- InstaPay Row -->
+      <div class="pay-row">
+        <div>
+          <span class="pay-label">تحويل فوري</span>
+          <div class="pay-name">📲 إنستا باي</div>
+          <div class="pay-meta">باسم: محمد صلاح محمد</div>
+          <div class="pay-handle">banda2009</div>
+        </div>
+        <div style="text-align:center">
+          <div class="pay-number">01157588524</div>
+        </div>
+        <div class="row-actions">
+          <a class="pill-btn gold" href="https://ipn.eg/S/banda2009/instapay/3YNkpr" target="_blank" rel="noopener noreferrer" onclick="showToast('جاري فتح إنستا باي...')">فتح إنستا باي</a>
+          <button type="button" class="pill-btn" onclick="copyText('01157588524','رقم إنستا باي')">نسخ الرقم</button>
+        </div>
+      </div>
+
+      <!-- Orange Cash Row -->
+      <div class="pay-row">
+        <div>
+          <span class="pay-label">محفظة إلكترونية</span>
+          <div class="pay-name">🟠 أورنج كاش</div>
+          <div class="pay-meta">باسم: محمد صلاح محمد</div>
+        </div>
+        <div style="text-align:center">
+          <div class="pay-number">01220534125</div>
+        </div>
+        <div class="row-actions">
+          <button type="button" class="pill-btn primary" onclick="copyText('01220534125','رقم أورنج كاش')">نسخ الرقم</button>
+        </div>
+      </div>
+
+      <!-- WhatsApp Confirmation Form -->
+      <div style="margin-top:34px">
+        <h3 style="margin:0 0 6px;color:var(--gold-hi);font-size:19px">تأكيد المساهمة على واتساب</h3>
+        <div class="chip-strip" id="intentChips">
+          <button type="button" class="chip" onclick="pickIntent(this,'بلح باللبن')">🍶 بلح باللبن</button>
+          <button type="button" class="chip" onclick="pickIntent(this,'شنطة رمضان')">🛍️ شنطة رمضان</button>
+          <button type="button" class="chip" onclick="pickIntent(this,'وجبة إفطار')">🍲 وجبة إفطار</button>
+          <button type="button" class="chip" onclick="pickIntent(this,'صدقة عامة')">🤍 صدقة عامة</button>
+        </div>
+
+        <form class="form-grid" id="waForm">
+          <div class="field">
+            <label for="donorName">الاسم (اختياري)</label>
+            <input type="text" id="donorName" placeholder="مثال: أحمد محمد" maxlength="80">
+          </div>
+          <div class="field">
+            <label for="donorAmount">المبلغ أو الوصف</label>
+            <input type="text" id="donorAmount" placeholder="مثال: 100 ج" maxlength="80">
+          </div>
+          <div class="field full">
+            <label for="donorMethod">طريقة التحويل</label>
+            <select id="donorMethod">
+              <option value="إنستا باي">إنستا باي</option>
+              <option value="أورنج كاش">أورنج كاش</option>
+              <option value="استفسار أو تواصل">استفسار أو تواصل</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="msgType">نوع الرسالة</label>
+            <select id="msgType">
+              <option value="تأكيد مساهمة">تأكيد مساهمة</option>
+              <option value="استفسار">استفسار</option>
+              <option value="دعاء وشكر">دعاء وشكر</option>
+            </select>
+          </div>
+          <div class="full" style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--gold-hi)">
+            <input type="checkbox" id="secretCheck" onchange="toggleSecret(this)" style="width:auto">
+            <label for="secretCheck" style="margin:0;cursor:pointer">إرسال كـ «صدقة سر» (يُكتب فاعل خير)</label>
+          </div>
+          <div class="full" style="display:flex;gap:10px;flex-wrap:wrap">
+            <button type="submit" class="btn-lg btn-wa" style="flex:1;justify-content:center">إرسال التأكيد على واتساب 💬</button>
+            <button type="button" class="btn-lg btn-outline" onclick="downloadVCard()">حفظ رقم المبادرة 📇</button>
+          </div>
+        </form>
+
+        <div id="logBox" style="display:none;margin-top:26px">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+            <strong style="color:var(--gold-hi);font-size:14px" id="logTitle">سجل محلي على جهازك</strong>
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              <button type="button" class="pill-btn gold" onclick="openReceiptModal()">إيصال آخر مساهمة 🧾</button>
+              <button type="button" class="pill-btn" onclick="clearLogs()">مسح</button>
+            </div>
+          </div>
+          <ul class="log-ul" id="logList"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tasbih Section -->
+  <section class="band tinted" id="tasbih">
+    <div class="container">
+      <div class="sec-head" style="text-align:center">
+        <div class="eyebrow">الركن الروحاني</div>
+        <h2>عدّاد التسبيح والأذكار</h2>
+        <p>اختر الذكر وسبّح براحتك — العدّاد محفوظ تلقائيًا على جهازك.</p>
+      </div>
+      <div class="chip-strip" style="justify-content:center" id="zikrChips">
+        <button type="button" class="chip active" onclick="setZikr(this,'سبحان الله')">سبحان الله</button>
+        <button type="button" class="chip" onclick="setZikr(this,'الحمد لله')">الحمد لله</button>
+        <button type="button" class="chip" onclick="setZikr(this,'الله أكبر')">الله أكبر</button>
+        <button type="button" class="chip" onclick="setZikr(this,'لا إله إلا الله')">لا إله إلا الله</button>
+        <button type="button" class="chip" onclick="setZikr(this,'أستغفر الله العظيم')">أستغفر الله</button>
+        <button type="button" class="chip" onclick="setZikr(this,'اللهم صل وسلم على سيدنا محمد')">الصلاة على النبي</button>
+      </div>
+      <div class="tasbih-stage">
+        <div id="zikrLabel" style="color:var(--gold);font-weight:bold;font-size:16px">سبحان الله</div>
+        <div class="tasbih-num" id="tasbihNum">0</div>
+        <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap">
+          <button type="button" class="btn-lg btn-wa" onclick="incTasbih()">اضغط للتسبيح 🤍</button>
+          <button type="button" class="pill-btn gold" style="padding:13px 20px;font-size:14px" onclick="incTasbihBy(33)">+33 دفعة</button>
+          <button type="button" class="btn-lg btn-outline" onclick="resetTasbih()">تصفير</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daily Important Reminder Banner -->
+  <section class="band tight tinted" id="dailyReminder">
+    <div class="container">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;border-radius:14px;border:1px solid var(--gold);background:rgba(232,185,84,.08)">
+        <div style="flex:1;min-width:240px">
+          <div style="font-size:12.5px;font-weight:bold;color:var(--gold)">⚠️ تنبيه هام جدًا يومي</div>
+          <div id="dailyReminderText" style="font-size:15px;font-weight:bold;color:var(--gold-hi)">وردك اليومي من القرآن + الصلاة على النبي ﷺ (اللهم صل وسلم على سيدنا محمد)</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button type="button" class="pill-btn gold" onclick="ackDailyReminder()">تم ورد اليوم ✓</button>
+          <button type="button" class="pill-btn" onclick="openAlwaysQuran()">افتح المصحف 📖</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quran Khatma Section (30 Juz Restored) -->
+  <section class="band" id="khatma">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">ختمة رمضان</div>
+        <h2>متابعة ختمة القرآن (30 جزء)</h2>
+        <p>علّم على الجزء المنجز أو افتح صفحات المصحف مباشرة للقراءة — وزرار المصحف موجود دايمًا.</p>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <div id="khatmaStatus" style="font-weight:bold;color:var(--gold-hi)">تم إنجاز: 0 من 30 جزء (0%)</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button type="button" class="pill-btn primary" onclick="openAlwaysQuran()">فتح المصحف 📖</button>
+          <button type="button" class="pill-btn" onclick="completeNextJuz()">إنجاز التالي ✓</button>
+          <button type="button" class="pill-btn" id="resumeBtn" style="display:none" onclick="resumeQuran()">كمّل القراءة ↩️</button>
+          <button type="button" class="pill-btn gold" onclick="openReceiptModal()">إيصال محلي 🧾</button>
+          <button type="button" class="pill-btn" onclick="resetKhatma()">تصفير</button>
+          <button type="button" class="pill-btn" onclick="resetAllLocalData()">مسح بيانات الجهاز</button>
+        </div>
+      </div>
+      <div id="bookmarkSummaryWrap" style="display:none;margin-top:8px">
+        <button type="button" class="bookmark-chip" id="bookmarkSummaryBtn" onclick="goToBookmark()">🔖 علامة الوقف: صفحة 1</button>
+      </div>
+      <div class="chip-strip" style="margin-top:12px" aria-label="سور سريعة">
+        <button type="button" class="chip" onclick="openPageDirect(1,'الفاتحة والبقرة')">البداية (1)</button>
+        <button type="button" class="chip" onclick="openPageDirect(293,'سورة الكهف')">الكهف (293)</button>
+        <button type="button" class="chip" onclick="openPageDirect(440,'سورة يس')">يس (440)</button>
+        <button type="button" class="chip" onclick="openPageDirect(531,'سورة الرحمن')">الرحمن (531)</button>
+        <button type="button" class="chip" onclick="openPageDirect(562,'سورة الملك')">الملك (562)</button>
+      </div>
+      <div class="progress-line"><div class="progress-line-fill" id="khatmaBar"></div></div>
+      <div class="juz-grid" id="juzGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band tinted" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">شفافية ووضوح</div>
+        <h2>أسئلة سريعة</h2>
+      </div>
+      <details class="faq"><summary>هل يوجد مبلغ محدد للتبرع؟</summary><p>لا أبدًا، أي مساهمة مهما كانت بسيطة بتفرق وبتكمّل شنطة أو وجبة للصائمين.</p></details>
+      <details class="faq"><summary>هل لازم أكتب اسمي؟</summary><p>مش إلزامي، تقدر تختار «صدقة سر» في رسالة الواتساب بكل سهولة.</p></details>
+      <details class="faq"><summary>إزاي أشارك من غير تبرع مالي؟</summary><p>اضغط زر «مشاركة» فوق وابعت الرابط لصحابك وعيلتك؛ الدال على الخير كفاعله.</p></details>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>جزاكم الله خيرًا وتقبّل منكم صالح الأعمال 🤲</strong>
+      <div style="margin-top:6px">منصة الخير والعطاء — مبادرة فردية تطوعية (تقدير فلكي للمواعيد) • خصوصية محلية بدون تتبع</div>
+    </div>
+  </footer>
+</main>
+
+<button type="button" class="floating-quran-btn" id="alwaysQuranBtn" onclick="openAlwaysQuran()" aria-label="فتح المصحف">📖 المصحف</button>
+<!-- Mobile Dock -->
+<div class="mobile-dock">
+  <a href="#donate" style="background:var(--gold);color:#081c16">تبرع الآن</a>
+  <button type="button" onclick="openAlwaysQuran()" style="background:var(--wa);color:#fff">📖 القرآن</button>
+  <button type="button" onclick="openShareModal()" style="background:rgba(255,255,255,.12);color:#fff;flex:.75">مشاركة</button>
+</div>
+
+
+
+<!-- Intentional Exit & Back Confirmation Modal -->
+<div class="modal-backdrop" id="exitModal" role="dialog" aria-modal="true" aria-labelledby="exitTitle">
+  <div class="modal-panel">
+    <div style="font-size:36px">🛡️🌙</div>
+    <h3 id="exitTitle">عايز تخرج من الصفحة الأول ولا تفضل فيها؟</h3>
+    <p style="color:var(--muted)">لو دوست على زرار الخروج بالغلط، اختار «البقاء في الصفحة». لو متأكد، اختار «نعم، خروج».</p>
+    <div class="modal-actions">
+      <button type="button" class="btn-lg btn-wa" style="justify-content:center" onclick="stayOnPage()">البقاء في الصفحة ↩️</button>
+      <button type="button" class="btn-lg btn-outline" style="justify-content:center" onclick="leavePage()">نعم، خروج</button>
+    </div>
+  </div>
+</div>
+
+<!-- Share Modal -->
+<div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true">
+  <div class="modal-panel">
+    <div style="font-size:36px">📤🌙</div>
+    <h3>مشاركة منصة الخير</h3>
+    <p style="color:var(--muted)">الدال على الخير كفاعله 🤍</p>
+    <div class="modal-actions">
+      <button type="button" class="btn-lg btn-wa" style="justify-content:center" onclick="nativeShare()">مشاركة من الجهاز 📱</button>
+      <a class="btn-lg btn-outline" id="waShareLink" href="#" target="_blank" rel="noopener noreferrer" style="justify-content:center" onclick="closeModal('shareModal')">إرسال على واتساب 💬</a>
+      <button type="button" class="pill-btn" style="justify-content:center;padding:10px" onclick="copyShare()">نسخ الرابط + رسالة الخير</button>
+      <button type="button" class="pill-btn" style="justify-content:center;padding:10px" onclick="closeModal('shareModal')">إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<!-- Local Contribution Receipt & Summary Modal -->
+<div class="modal-backdrop" id="receiptModal" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+  <div class="modal-panel" style="text-align:right">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+      <h3 id="receiptTitle" style="margin:0">🧾 ملخص وإيصال محلي</h3>
+      <button type="button" class="pill-btn" onclick="closeModal('receiptModal')">إغلاق ✕</button>
+    </div>
+    <p style="color:var(--muted);font-size:13px;margin:6px 0 12px">تنبيه: هذا الإيصال محلي على جهازك للمراجعة أو المشاركة وليس إيصالًا بنكيًا رسميًا.</p>
+    <div id="receiptBody" style="background:var(--surface-strong);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px;line-height:1.9"></div>
+    <div class="modal-actions">
+      <button type="button" class="btn-lg btn-wa" style="justify-content:center" onclick="shareReceiptWhatsApp()">مشاركة الملخص على واتساب 💬</button>
+      <button type="button" class="pill-btn gold" style="justify-content:center;padding:10px" onclick="copyReceiptText()">نسخ نص الإيصال 📋</button>
+      <button type="button" class="pill-btn" style="justify-content:center;padding:10px" onclick="window.print()">طباعة / حفظ PDF 🖨️</button>
+    </div>
+  </div>
+</div>
+
+<!-- Quick Tasbih Modal -->
+<div class="modal-backdrop" id="tasbihModal" role="dialog" aria-modal="true" aria-labelledby="tasbihModalTitle">
+  <div class="modal-panel">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+      <h3 id="tasbihModalTitle" style="margin:0">📿 عدّاد التسبيح السريع</h3>
+      <button type="button" class="pill-btn" onclick="closeModal('tasbihModal')">إغلاق ✕</button>
+    </div>
+    <div class="chip-strip" style="justify-content:center;margin-top:12px" id="modalZikrChips">
+      <button type="button" class="chip active" onclick="syncZikr('سبحان الله', this)">سبحان الله</button>
+      <button type="button" class="chip" onclick="syncZikr('الحمد لله', this)">الحمد لله</button>
+      <button type="button" class="chip" onclick="syncZikr('الله أكبر', this)">الله أكبر</button>
+      <button type="button" class="chip" onclick="syncZikr('لا إله إلا الله', this)">لا إله إلا الله</button>
+      <button type="button" class="chip" onclick="syncZikr('أستغفر الله العظيم', this)">أستغفر الله</button>
+      <button type="button" class="chip" onclick="syncZikr('اللهم صل وسلم على سيدنا محمد', this)">الصلاة على النبي</button>
+    </div>
+    <div class="tasbih-stage" style="padding:10px 0">
+      <div id="modalZikrLabel" style="color:var(--gold);font-weight:bold;font-size:15px">سبحان الله</div>
+      <div class="tasbih-num" id="modalTasbihNum" style="font-size:56px">0</div>
+      <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap">
+        <button type="button" class="btn-lg btn-wa" onclick="incTasbih()">سبّح 🤍</button>
+        <button type="button" class="pill-btn gold" style="padding:12px 18px;font-size:13.5px" onclick="incTasbihBy(33)">+33</button>
+        <button type="button" class="btn-lg btn-outline" onclick="resetTasbih()">تصفير</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Quran Reader Modal -->
+<div class="modal-backdrop q-theme-caramel" id="qModal" role="dialog" aria-modal="true">
+  <div class="modal-panel">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+      <h3 id="qTitle" style="margin:0">الجزء 1</h3>
+      <button type="button" class="pill-btn" id="qFsBtn" onclick="toggleQFullscreen()">ملء الشاشة ⛶</button>
+    </div>
+
+    <div class="q-bookmark-bar">
+      <span id="qBmStatus">🔖 مفيش علامة وقف محفوظة لسه</span>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <button type="button" class="pill-btn gold" id="qSetBmBtn" onclick="toggleBookmarkHere()">حط علامة هنا 🔖</button>
+        <button type="button" class="pill-btn" id="qGoBmBtn" style="display:none" onclick="goToBookmark()">اذهب للعلامة</button>
+        <button type="button" class="pill-btn" id="qClrBmBtn" style="display:none" onclick="clearBookmark()">إزالة العلامة ✕</button>
+      </div>
+    </div>
+
+    <div class="q-toolbar">
+      <button type="button" class="pill-btn" onclick="stepQPage(-1)">السابقة →</button>
+      <span style="font-size:13px;font-weight:bold">صفحة</span>
+      <input type="number" id="qPageInput" class="q-page-input" min="1" max="604" value="1" onchange="loadQPage(this.value)">
+      <span id="qPageLbl" style="font-size:13px">/ 604</span>
+      <button type="button" class="pill-btn" onclick="stepQPage(1)">← التالية</button>
+    </div>
+
+    <div class="q-toolbar" aria-label="وضع القراءة">
+      <button type="button" class="pill-btn" data-qmode="day" onclick="setQMode('day')">نهاري ☀️</button>
+      <button type="button" class="pill-btn active" data-qmode="caramel" onclick="setQMode('caramel')">كاراميل 🍯</button>
+      <button type="button" class="pill-btn" data-qmode="night" onclick="setQMode('night')">ليلي 🌙</button>
+      <button type="button" class="pill-btn" onclick="zoomQ(-0.15)">−</button>
+      <button type="button" class="pill-btn" onclick="zoomQ(0)">100%</button>
+      <button type="button" class="pill-btn" onclick="zoomQ(0.15)">+</button>
+      <button type="button" class="pill-btn" onclick="loadQPage(qPage)">إعادة تحميل ↻</button>
+    </div>
+
+    <div class="q-img-wrap" id="qImgWrap">
+      <div class="q-stage" id="qStage">
+        <img id="qImg" class="q-img mode-caramel" alt="صفحة من المصحف">
+        <div id="qFallback" style="color:#5e3d14;font-size:13px;padding:12px">جاري تحميل الصفحة...</div>
+      </div>
+    </div>
+    <div class="q-hint">
+      <span>حرّك الصفحة يمين/شمال وفوق/تحت براحتك</span>
+      <span>•</span>
+      <button type="button" class="pill-btn" style="padding:3px 10px;font-size:11.5px" onclick="resetQView()">توسيط العرض</button>
+    </div>
+
+    <div class="modal-actions">
+      <a class="btn-lg btn-wa" id="qExt" href="https://quran.com/page/1" target="_blank" rel="noopener noreferrer" style="justify-content:center">فتح على Quran.com</a>
+      <button type="button" class="pill-btn" style="justify-content:center;padding:10px" onclick="closeModal('qModal')">إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const CONFIG = {
+  ownerName: 'محمد صلاح محمد',
+  phoneWa: '201290074573',
+  instapayHandle: 'banda2009',
+  instapayPhone: '01157588524',
+  orangeCashPhone: '01220534125'
+};
+const PHONE_WA = CONFIG.phoneWa;
+const LOG_KEY = 'khair_platform_logs_v1';
+const TASBIH_KEY = 'khair_platform_tasbih_v1';
+const KHATMA_KEY = 'khair_platform_khatma_v1';
+const THEME_KEY = 'khair_platform_theme_v1';
+const LAST_P_KEY = 'khair_platform_last_page_v1';
+const JUZ_PAGES = [1,22,42,62,82,102,121,142,162,182,201,222,242,262,282,302,322,342,362,382,402,422,442,462,482,502,522,542,562,582];
+let selectedIntent = '';
+let qPage = 1;
+let toastT = null;
+
+function showToast(msg){
+  const el = document.getElementById('toast');
+  if(!el) return;
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastT);
+  toastT = setTimeout(() => el.classList.remove('show'), 2400);
+}
+function copyFallback(text){
+  const t = document.createElement('textarea');
+  t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+  document.body.appendChild(t); t.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  t.remove();
+}
+function copyText(text, label){
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(text).then(() => showToast('تم نسخ ' + label + ' ✓')).catch(() => { copyFallback(text); showToast('تم النسخ ✓'); });
+  } else { copyFallback(text); showToast('تم النسخ ✓'); }
+}
+function confirmExternal(name){
+  return window.confirm('أنت الآن تنتقل إلى رابط خارجي آمن: ' + name + '.\nهل تريد المتابعة؟');
+}
+function openModal(id){ const m = document.getElementById(id); if(m) m.classList.add('open'); }
+function closeModal(id){ const m = document.getElementById(id); if(m) m.classList.remove('open'); }
+
+// Theme
+function applyTheme(t){
+  const light = t === 'light';
+  document.body.classList.toggle('light-theme', light);
+  const b = document.getElementById('themeBtn');
+  if(b) b.textContent = light ? 'ليلي 🌙' : 'نهاري ☀️';
+}
+function toggleTheme(){
+  const next = document.body.classList.contains('light-theme') ? 'dark' : 'light';
+  applyTheme(next);
+  try{ localStorage.setItem(THEME_KEY, next); }catch(e){}
+}
+try{ applyTheme(localStorage.getItem(THEME_KEY) || 'dark'); }catch(e){}
+
+// Countdown
+function tick(){
+  const diff = new Date('2027-02-08T00:00:00+02:00') - new Date();
+  if(diff <= 0){ document.getElementById('countdownBox').innerHTML = '<strong style="color:var(--gold-hi)">رمضان كريم — تقبّل الله منا ومنكم 🌙</strong>'; return; }
+  document.getElementById('cdD').textContent = String(Math.floor(diff/86400000)).padStart(2,'0');
+  document.getElementById('cdH').textContent = String(Math.floor((diff%86400000)/3600000)).padStart(2,'0');
+  document.getElementById('cdM').textContent = String(Math.floor((diff%3600000)/60000)).padStart(2,'0');
+  document.getElementById('cdS').textContent = String(Math.floor((diff%60000)/1000)).padStart(2,'0');
+}
+tick(); setInterval(tick, 1000);
+
+// Progress bar
+window.addEventListener('scroll', () => {
+  const m = document.documentElement.scrollHeight - window.innerHeight;
+  document.getElementById('progressFill').style.width = (m > 0 ? Math.min(100, (window.scrollY/m)*100) : 0) + '%';
+}, { passive: true });
+
+// Intent & Form
+function pickIntent(btn, val){
+  document.querySelectorAll('#intentChips .chip').forEach(c => c.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  selectedIntent = val;
+  showToast('تم اختيار: ' + val);
+}
+function chooseIntentJump(val){
+  const chips = Array.from(document.querySelectorAll('#intentChips .chip'));
+  const target = chips.find(c => c.textContent.includes(val));
+  pickIntent(target, val);
+  document.getElementById('donate').scrollIntoView({ behavior: 'smooth' });
+}
+function toggleSecret(cb){
+  const inp = document.getElementById('donorName');
+  inp.disabled = cb.checked;
+  if(cb.checked){ inp.value = ''; inp.placeholder = 'صدقة سر (فاعل خير)'; }
+  else { inp.placeholder = 'مثال: أحمد محمد'; }
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function renderLogs(){
+  const box = document.getElementById('logBox'), ul = document.getElementById('logList');
+  let logs = []; try{ logs = JSON.parse(localStorage.getItem(LOG_KEY) || '[]'); }catch(e){}
+  if(!logs.length){ box.style.display = 'none'; return; }
+  box.style.display = 'block';
+  document.getElementById('logTitle').textContent = 'مسودات محلية على جهازك (' + logs.length + ')';
+  ul.innerHTML = logs.slice(0,5).map(l => '<li><span><strong>' + escapeHtml(l.name) + '</strong> — ' + escapeHtml(l.note) + '</span><span style="color:var(--gold)">' + escapeHtml(l.method) + '</span></li>').join('');
+}
+function clearLogs(){ localStorage.removeItem(LOG_KEY); renderLogs(); showToast('تم مسح السجل'); }
+
+document.getElementById('waForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const isSecret = document.getElementById('secretCheck').checked;
+  const name = isSecret ? 'فاعل خير (صدقة سر)' : (document.getElementById('donorName').value.trim() || 'فاعل خير');
+  const amt = document.getElementById('donorAmount').value.trim();
+  const method = document.getElementById('donorMethod').value;
+  const msgType = document.getElementById('msgType') ? document.getElementById('msgType').value : 'تأكيد مساهمة';
+  let txt = 'السلام عليكم يا أستاذ محمد،\nالنوع: ' + msgType + '\nالاسم: ' + name + '\nطريقة التحويل: ' + method;
+  if(selectedIntent) txt += '\nالبند: ' + selectedIntent;
+  if(amt) txt += '\nالمبلغ / الوصف: ' + amt;
+  const url = 'https://wa.me/' + PHONE_WA + '?text=' + encodeURIComponent(txt);
+  try{
+    const logs = JSON.parse(localStorage.getItem(LOG_KEY) || '[]');
+    logs.unshift({ name, method, note: [selectedIntent, amt].filter(Boolean).join(' — ') || method });
+    localStorage.setItem(LOG_KEY, JSON.stringify(logs.slice(0,15)));
+    renderLogs();
+  }catch(e){}
+  window.open(url, '_blank', 'noopener,noreferrer');
+  showToast('تم فتح واتساب برسالتك ✓');
+});
+renderLogs();
+
+// vCard
+function downloadVCard(){
+  const vcf = ['BEGIN:VCARD','VERSION:3.0','FN:محمد صلاح محمد - منصة الخير','TEL;TYPE=CELL:+201290074573','NOTE:إنستا باي: 01157588524 (banda2009) | أورنج كاش: 01220534125','END:VCARD'].join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([vcf], { type: 'text/vcard;charset=utf-8' }));
+  a.download = 'mobadra-khair.vcf'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+  showToast('تم تحميل بطاقة الرقم ✓');
+}
+
+// Share
+function buildEnhancedShareText(){
+  return [
+    '🌙 شارك في منصة الخير والعطاء لرمضان 🤍',
+    'اللهم صلِّ وسلِّم وبارك على سيدنا محمد ﷺ',
+    'الدال على الخير كفاعله — ساهم أو شارك الختمة والأذكار:',
+    window.location.href
+  ].join('\n');
+}
+function openShareModal(){
+  const full = buildEnhancedShareText();
+  document.getElementById('waShareLink').href = 'https://wa.me/?text=' + encodeURIComponent(full);
+  openModal('shareModal');
+}
+function nativeShare(){
+  const full = buildEnhancedShareText();
+  if(navigator.share && window.isSecureContext){
+    navigator.share({ title: document.title, text: full, url: window.location.href }).catch(() => copyShare());
+  } else copyShare();
+}
+function copyShare(){ copyText(buildEnhancedShareText(), 'رسالة المشاركة والرابط'); closeModal('shareModal'); }
+
+
+function buildReceiptText(){
+  let logs = [];
+  try{ logs = JSON.parse(localStorage.getItem(LOG_KEY) || '[]'); }catch(e){}
+  const last = logs[0] || null;
+  const bm = getBookmark();
+  const lines = [
+    '🧾 إيصال / ملخص محلي — منصة الخير والعطاء',
+    'التاريخ: ' + new Date().toLocaleString('ar-EG'),
+    'ختمة القرآن: ' + doneJuz.length + ' من 30 جزء (' + Math.round((doneJuz.length/30)*100) + '%)',
+    'عدّاد التسبيح: ' + tCount,
+    bm ? ('علامة الوقف: صفحة ' + bm) : 'علامة الوقف: غير محددة',
+    'عدد المسودات المسجلة: ' + logs.length
+  ];
+  if(last){
+    lines.push('آخر مساهمة: ' + last.name + ' | ' + last.method + (last.note ? (' | ' + last.note) : ''));
+  } else {
+    lines.push('آخر مساهمة: لا توجد مسودة مسجلة بعد');
+  }
+  lines.push('اللهم صلِّ وسلِّم على سيدنا محمد ﷺ');
+  return lines.join('\n');
+}
+function openReceiptModal(){
+  let logs = [];
+  try{ logs = JSON.parse(localStorage.getItem(LOG_KEY) || '[]'); }catch(e){}
+  const last = logs[0] || null;
+  const bm = getBookmark();
+  const body = document.getElementById('receiptBody');
+  if(body){
+    body.innerHTML = [
+      '<div><strong>عدد المسودات المسجلة:</strong> ' + logs.length + '</div>',
+      '<div><strong>آخر مساهمة:</strong> ' + (last ? (escapeHtml(last.name) + ' — ' + escapeHtml(last.method) + (last.note ? (' (' + escapeHtml(last.note) + ')') : '')) : 'لا توجد مسودة مسجلة بعد') + '</div>',
+      '<div><strong>الختمة:</strong> ' + doneJuz.length + ' / 30 جزء (' + Math.round((doneJuz.length/30)*100) + '%)</div>',
+      '<div><strong>التسبيح:</strong> ' + tCount + '</div>',
+      '<div><strong>علامة الوقف:</strong> ' + (bm ? ('صفحة ' + bm) : 'غير محددة') + '</div>'
+    ].join('');
+  }
+  openModal('receiptModal');
+}
+function copyReceiptText(){ copyText(buildReceiptText(), 'نص الإيصال المحلي'); }
+function shareReceiptWhatsApp(){
+  const url = 'https://wa.me/' + PHONE_WA + '?text=' + encodeURIComponent(buildReceiptText());
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
+
+// Tasbih
+let tCount = 0; try{ tCount = Number(localStorage.getItem(TASBIH_KEY) || 0); }catch(e){}
+function renderTasbihCounts(){
+  const n1 = document.getElementById('tasbihNum');
+  const n2 = document.getElementById('modalTasbihNum');
+  if(n1) n1.textContent = tCount;
+  if(n2) n2.textContent = tCount;
+}
+renderTasbihCounts();
+function openTasbihModal(){
+  renderTasbihCounts();
+  openModal('tasbihModal');
+}
+function syncZikr(txt, btn){
+  document.querySelectorAll('#zikrChips .chip, #modalZikrChips .chip').forEach(c => {
+    c.classList.toggle('active', c.textContent.trim() === (btn ? btn.textContent.trim() : txt));
+  });
+  const l1 = document.getElementById('zikrLabel');
+  const l2 = document.getElementById('modalZikrLabel');
+  if(l1) l1.textContent = txt;
+  if(l2) l2.textContent = txt;
+}
+function setZikr(btn, txt){ syncZikr(txt, btn); }
+function incTasbihBy(n){
+  tCount += (n || 1);
+  renderTasbihCounts();
+  try{ localStorage.setItem(TASBIH_KEY, String(tCount)); }catch(e){}
+  try{ if(navigator.vibrate) navigator.vibrate(n >= 33 ? [25, 40, 25] : 12); }catch(e){}
+  if(tCount % 33 === 0 || n >= 33) showToast('تقبّل الله منك — ' + tCount + ' تسبيحة 🤍');
+}
+function incTasbih(){ incTasbihBy(1); }
+function resetTasbih(){ tCount = 0; renderTasbihCounts(); try{ localStorage.setItem(TASBIH_KEY, '0'); }catch(e){} }
+
+// Daily reminder + 30-Juz Khatma + always-available Quran opener
+const DAILY_REM_KEY = 'khair_platform_daily_rem_v1';
+let doneJuz = [];
+try{ doneJuz = JSON.parse(localStorage.getItem(KHATMA_KEY) || '[]'); }catch(e){}
+
+function getTodayKey(){
+  const d = new Date();
+  return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+}
+function ackDailyReminder(){
+  try{ localStorage.setItem(DAILY_REM_KEY, getTodayKey()); }catch(e){}
+  const el = document.getElementById('dailyReminderText');
+  if(el) el.textContent = 'تم تسجيل وردك اليومي ✓ — اللهم صل وسلم على سيدنا محمد';
+  showToast('تقبّل الله منك ورد اليوم 🤍');
+}
+(function initDailyReminder(){
+  const today = getTodayKey();
+  let last = '';
+  try{ last = localStorage.getItem(DAILY_REM_KEY) || ''; }catch(e){}
+  const el = document.getElementById('dailyReminderText');
+  if(last === today){
+    if(el) el.textContent = 'تم تسجيل وردك اليومي ✓ — اللهم صل وسلم على سيدنا محمد';
+  } else {
+    setTimeout(() => showToast('⚠️ تنبيه يومي: لا تنسَ ورد القرآن والصلاة على النبي ﷺ'), 900);
+  }
+})();
+
+function openAlwaysQuran(){
+  let p = 1;
+  try{
+    const bm = Number(localStorage.getItem('khair_platform_bookmark_v1') || 0);
+    const lp = Number(localStorage.getItem(LAST_P_KEY) || 0);
+    p = (lp >= 1 && lp <= 604) ? lp : ((bm >= 1 && bm <= 604) ? bm : 1);
+  }catch(e){}
+  loadQPage(p);
+  setQMode(qMode);
+  openModal('qModal');
+}
+function renderKhatma(){
+  const g = document.getElementById('juzGrid');
+  let out = '';
+  let bmJuz = 0;
+  try{ const bm = Number(localStorage.getItem('khair_platform_bookmark_v1') || 0); if(bm >= 1 && bm <= 604) bmJuz = getJuzFromPage(bm); }catch(e){}
+  for(let i=1;i<=30;i++){
+    const cls = (doneJuz.includes(i)?' done':'') + (bmJuz===i?' has-mark':'');
+    out += '<div class="juz-item"><button type="button" class="juz-btn' + cls + '" onclick="toggleJuz(' + i + ')">' + i + '</button><button type="button" class="juz-open" onclick="openJuz(' + i + ')">قراءة</button></div>';
+  }
+  if(g) g.innerHTML = out;
+  const pct = Math.round((doneJuz.length/30)*100);
+  const st = document.getElementById('khatmaStatus');
+  if(st) st.textContent = 'تم إنجاز: ' + doneJuz.length + ' من 30 جزء (' + pct + '%)';
+  const bar = document.getElementById('khatmaBar');
+  if(bar) bar.style.width = pct + '%';
+  try{
+    const lp = Number(localStorage.getItem(LAST_P_KEY) || 0);
+    const rb = document.getElementById('resumeBtn');
+    if(rb) rb.style.display = lp >= 1 ? 'inline-flex' : 'none';
+  }catch(e){}
+}
+function toggleJuz(n){
+  const i = doneJuz.indexOf(n);
+  if(i >= 0) doneJuz.splice(i,1); else doneJuz.push(n);
+  try{ localStorage.setItem(KHATMA_KEY, JSON.stringify(doneJuz)); }catch(e){}
+  renderKhatma();
+}
+function completeNextJuz(){
+  for(let i=1;i<=30;i++){ if(!doneJuz.includes(i)){ toggleJuz(i); showToast('تم إنجاز الجزء ' + i + ' ✓'); return; } }
+  showToast('الختمة مكتملة ما شاء الله 🌙');
+}
+function resetKhatma(){ doneJuz = []; try{ localStorage.setItem(KHATMA_KEY, '[]'); }catch(e){} renderKhatma(); }
+renderKhatma();
+
+// Quran Reader (Caramel Mode + Bookmark + Zoom + Fullscreen + Swipe)
+const BM_KEY = 'khair_platform_bookmark_v1';
+const QMODE_KEY = 'khair_platform_qmode_v1';
+let qZoom = 1;
+let qMode = 'caramel';
+try{ qMode = localStorage.getItem(QMODE_KEY) || 'caramel'; }catch(e){ qMode = 'caramel'; }
+
+function getJuzFromPage(p){
+  for(let i = JUZ_PAGES.length - 1; i >= 0; i--){
+    if(p >= JUZ_PAGES[i]) return i + 1;
+  }
+  return 1;
+}
+function getBookmark(){
+  try{ return Number(localStorage.getItem(BM_KEY) || 0); }catch(e){ return 0; }
+}
+function updateBookmarkUI(){
+  const bm = getBookmark();
+  const wrap = document.getElementById('bookmarkSummaryWrap');
+  const sumBtn = document.getElementById('bookmarkSummaryBtn');
+  const st = document.getElementById('qBmStatus');
+  const goBtn = document.getElementById('qGoBmBtn');
+  const clrBtn = document.getElementById('qClrBmBtn');
+  const setBtn = document.getElementById('qSetBmBtn');
+  if(bm >= 1 && bm <= 604){
+    const j = getJuzFromPage(bm);
+    if(wrap) wrap.style.display = 'block';
+    if(sumBtn) sumBtn.textContent = '🔖 علامة الوقف: الجزء ' + j + ' — صفحة ' + bm + ' (اضغط للذهاب)';
+    if(st) st.textContent = '🔖 علامة الوقف الحالية: ص ' + bm + ' (الجزء ' + j + ')';
+    if(goBtn) goBtn.style.display = 'inline-flex';
+    if(clrBtn) clrBtn.style.display = 'inline-flex';
+    if(setBtn) setBtn.textContent = (bm === qPage) ? 'شيل العلامة هنا ✕' : 'حط علامة هنا 🔖';
+  } else {
+    if(wrap) wrap.style.display = 'none';
+    if(st) st.textContent = '🔖 مفيش علامة وقف محفوظة لسه';
+    if(goBtn) goBtn.style.display = 'none';
+    if(clrBtn) clrBtn.style.display = 'none';
+    if(setBtn) setBtn.textContent = 'حط علامة هنا 🔖';
+  }
+}
+function clearBookmark(){
+  try{ localStorage.removeItem(BM_KEY); }catch(e){}
+  updateBookmarkUI();
+  renderKhatma();
+  showToast('تمت إزالة علامة الوقف');
+}
+function saveBookmark(){
+  try{ localStorage.setItem(BM_KEY, String(qPage)); }catch(e){}
+  updateBookmarkUI();
+  renderKhatma();
+  showToast('تم حفظ علامة الوقف عند صفحة ' + qPage + ' 🔖');
+}
+function toggleBookmarkHere(){
+  const bm = getBookmark();
+  if(bm === qPage){
+    clearBookmark();
+  } else {
+    saveBookmark();
+  }
+}
+function goToBookmark(){
+  const bm = getBookmark();
+  if(!bm){ showToast('مفيش علامة وقف محفوظة'); return; }
+  const j = getJuzFromPage(bm);
+  document.getElementById('qTitle').textContent = 'الجزء ' + j + ' (علامة الوقف)';
+  loadQPage(bm);
+  openModal('qModal');
+  showToast('تم فتح علامة الوقف — صفحة ' + bm + ' 🔖');
+}
+function setQMode(m){
+  qMode = (m === 'day' || m === 'night' || m === 'caramel') ? m : 'caramel';
+  const modal = document.getElementById('qModal');
+  if(modal){
+    modal.classList.remove('q-theme-day', 'q-theme-caramel', 'q-theme-night');
+    modal.classList.add('q-theme-' + qMode);
+  }
+  const img = document.getElementById('qImg');
+  if(img){
+    img.classList.remove('mode-day', 'mode-caramel', 'mode-night');
+    img.classList.add('mode-' + qMode);
+  }
+  document.querySelectorAll('[data-qmode]').forEach(b => {
+    b.classList.toggle('active', b.getAttribute('data-qmode') === qMode);
+  });
+  try{ localStorage.setItem(QMODE_KEY, qMode); }catch(e){}
+}
+function resetQView(){
+  qZoom = 1;
+  const img = document.getElementById('qImg');
+  const wrap = document.getElementById('qImgWrap');
+  if(img){
+    img.style.width = '100%';
+    img.style.maxWidth = '100%';
+    img.style.margin = '0 auto';
+  }
+  if(wrap){ wrap.scrollTop = 0; wrap.scrollLeft = 0; }
+  showToast('تم توسيط الصفحة');
+}
+function zoomQ(delta){
+  if(delta === 0){ resetQView(); return; }
+  qZoom = Math.max(1.0, Math.min(2.6, Number((qZoom + delta).toFixed(2))));
+  const img = document.getElementById('qImg');
+  const wrap = document.getElementById('qImgWrap');
+  if(img){
+    img.style.width = qZoom === 1 ? '100%' : Math.round(qZoom * 100) + '%';
+    img.style.maxWidth = qZoom > 1 ? 'none' : '100%';
+    img.style.margin = '0 auto';
+  }
+  if(wrap && qZoom === 1){ wrap.scrollLeft = 0; wrap.scrollTop = 0; }
+  showToast(qZoom === 1 ? 'حجم الصفحة: 100%' : 'تكبير: ' + Math.round(qZoom * 100) + '% — حرّك في أي اتجاه');
+}
+function toggleQFullscreen(){
+  const modal = document.getElementById('qModal');
+  const btn = document.getElementById('qFsBtn');
+  if(!modal) return;
+  const on = modal.classList.toggle('q-fullscreen');
+  if(btn) btn.textContent = on ? 'تصغير ✕' : 'ملء الشاشة ⛶';
+}
+function loadQPage(p){
+  qPage = Math.max(1, Math.min(604, Number(p) || 1));
+  try{ localStorage.setItem(LAST_P_KEY, String(qPage)); }catch(e){}
+  const j = getJuzFromPage(qPage);
+  document.getElementById('qTitle').textContent = 'الجزء ' + j + ' — صفحة ' + qPage;
+  const inp = document.getElementById('qPageInput');
+  if(inp) inp.value = String(qPage);
+  document.getElementById('qPageLbl').textContent = '/ 604';
+  document.getElementById('qExt').href = 'https://quran.com/page/' + qPage;
+  const p3 = String(qPage).padStart(3,'0');
+  const wrap = document.getElementById('qImgWrap'); if(wrap){ wrap.scrollTop = 0; wrap.scrollLeft = 0; }
+  const img = document.getElementById('qImg'), fb = document.getElementById('qFallback');
+  img.style.display = 'none'; fb.style.display = 'block'; fb.textContent = '⏳ جاري تحميل صفحة ' + qPage + '...';
+  const srcs = [
+    'https://everyayah.com/data/QuranPages_hafs_images/page' + p3 + '.png',
+    'https://android.quran.com/data/width_1024/page' + p3 + '.png',
+    'https://www.searchtruth.com/quran/images1/' + qPage + '.jpg'
+  ];
+  let idx = 0;
+  function next(){
+    if(idx >= srcs.length){ fb.textContent = 'تعذّر التحميل — افتح الصفحة من Quran.com بالأسفل'; return; }
+    img.onload = () => { fb.style.display = 'none'; img.style.display = 'block'; setQMode(qMode); };
+    img.onerror = next;
+    img.src = srcs[idx++];
+  }
+  next();
+  updateBookmarkUI();
+  renderKhatma();
+}
+function openJuz(j){
+  loadQPage(JUZ_PAGES[j-1] || 1);
+  setQMode(qMode);
+  openModal('qModal');
+}
+function resumeQuran(){
+  let lp = 1; try{ lp = Number(localStorage.getItem(LAST_P_KEY) || 1); }catch(e){}
+  loadQPage(lp);
+  setQMode(qMode);
+  openModal('qModal');
+}
+function stepQPage(d){ loadQPage(qPage + d); }
+
+function openPageDirect(p, label){
+  loadQPage(p);
+  setQMode(qMode);
+  if(label) document.getElementById('qTitle').textContent = label + ' — صفحة ' + qPage;
+  openModal('qModal');
+}
+function resetAllLocalData(){
+  if(!window.confirm('هل تريد مسح بياناتك المحلية على هذا الجهاز (الختمة، التسبيح، علامة الوقف، المسودات)؟')) return;
+  [LOG_KEY, TASBIH_KEY, KHATMA_KEY, LAST_P_KEY, BM_KEY, QMODE_KEY].forEach(k => {
+    try{ localStorage.removeItem(k); }catch(e){}
+  });
+  tCount = 0;
+  doneJuz = [];
+  renderTasbihCounts();
+  renderLogs();
+  updateBookmarkUI();
+  renderKhatma();
+  showToast('تم مسح البيانات المحلية ✓');
+}
+
+
+// Swipe left/right ONLY when NOT zoomed in; when zoomed, allow smooth panning without closing or flipping
+(function initFreeQuranMove(){
+  const wrap = document.getElementById('qImgWrap');
+  const qm = document.getElementById('qModal');
+  if(wrap){
+    let isDragging = false, startX = 0, startY = 0, scrollL = 0, scrollT = 0;
+    wrap.addEventListener('mousedown', e => {
+      if(e.button !== 0) return;
+      isDragging = true;
+      startX = e.clientX; startY = e.clientY;
+      scrollL = wrap.scrollLeft; scrollT = wrap.scrollTop;
+    });
+    window.addEventListener('mousemove', e => {
+      if(!isDragging) return;
+      wrap.scrollLeft = scrollL - (e.clientX - startX);
+      wrap.scrollTop = scrollT - (e.clientY - startY);
+    });
+    window.addEventListener('mouseup', () => { isDragging = false; });
+  }
+  if(qm){
+    qm.addEventListener('click', e => {
+      if(e.target === qm) closeModal('qModal');
+    });
+  }
+  document.addEventListener('keydown', e => {
+    if(!qm || !qm.classList.contains('open')) return;
+    if(e.key === 'Escape') closeModal('qModal');
+    if(e.key === 'ArrowLeft') stepQPage(1);
+    if(e.key === 'ArrowRight') stepQPage(-1);
+  });
+})();
+
+setQMode(qMode);
+updateBookmarkUI();
+
+
+// Accidental edge tap + back gesture exit confirmation
+(function initEdgeAndBackConfirm(){
+  let allowExit = false;
+  let armed = false;
+
+  function armHistory(){
+    if(armed) return;
+    armed = true;
+    try{
+      if(!history.state || !history.state.khairGuard){
+        history.replaceState({ khairGuard: true }, '', location.href);
+        history.pushState({ khairGuard: true }, '', location.href);
+      }
+    }catch(e){}
+  }
+
+  let edgeStartX = null, edgeStartY = null;
+  document.addEventListener('pointerdown', function(e){
+    if(allowExit || e.pointerType !== 'touch') return;
+    if(document.querySelector('.modal-backdrop.open')) return;
+    const edgeW = 20;
+    const w = window.innerWidth || document.documentElement.clientWidth || 0;
+    if(e.clientX <= edgeW || (w - e.clientX) <= edgeW){
+      edgeStartX = e.clientX;
+      edgeStartY = e.clientY;
+    } else {
+      edgeStartX = null;
+    }
+  }, { passive: true });
+  document.addEventListener('pointerup', function(e){
+    if(allowExit || edgeStartX === null) return;
+    const dx = Math.abs(e.clientX - edgeStartX);
+    const dy = Math.abs(e.clientY - edgeStartY);
+    edgeStartX = null;
+    if(dx > 48 && dx > dy * 1.5){
+      armHistory();
+      openModal('exitModal');
+    }
+  }, { passive: true });
+
+  window.addEventListener('popstate', function(){
+    if(allowExit) return;
+    const qm = document.getElementById('qModal');
+    if(qm && qm.classList.contains('open')){
+      closeModal('qModal');
+      try{ history.pushState({ khairGuard: true }, '', location.href); }catch(e){}
+      return;
+    }
+    openModal('exitModal');
+  });
+
+  window.stayOnPage = function(){
+    window.__khairAllowExit = false;
+    closeModal('exitModal');
+    try{ history.pushState({ khairGuard: true }, '', location.href); }catch(e){}
+    showToast('أهلاً بك — مستمرون في الصفحة 🤍');
+  };
+
+  window.leavePage = function(){
+    allowExit = true;
+    window.__khairAllowExit = true;
+    closeModal('exitModal');
+    try{ history.go(-2); }catch(e){}
+    setTimeout(function(){
+      try{ window.close(); }catch(e){}
+    }, 180);
+  };
+})();
+
+
+(function initAutoSalawatOnEnter(){
+  let lastTrigger = 0;
+  function triggerSalawat(){
+    const now = Date.now();
+    if(now - lastTrigger < 2500) return;
+    lastTrigger = now;
+    const bar = document.getElementById('salawatTopBar');
+    if(bar){
+      bar.style.transform = 'scale(1.02)';
+      setTimeout(() => { bar.style.transform = ''; }, 320);
+    }
+    showToast('ﷺ صلِّ على النبي — اللهم صلِّ وسلِّم على سيدنا محمد');
+  }
+  window.addEventListener('DOMContentLoaded', () => setTimeout(triggerSalawat, 250));
+  window.addEventListener('pageshow', () => setTimeout(triggerSalawat, 250));
+})();
+
+
+// === Hardened Security & Intentional Exit Guard (v14) ===
+(function initSecurityShield(){
+  'use strict';
+
+  // Freeze CONFIG against runtime tampering
+  try{
+    Object.freeze(CONFIG);
+  }catch(e){}
+
+  // Strict URL allowlist helper for external links
+  window.isSafeExternalUrl = function(url){
+    try{
+      const u = new URL(String(url), window.location.origin);
+      if(u.protocol === 'https:'){
+        const host = u.hostname.toLowerCase();
+        return host === 'wa.me' || host === 'api.whatsapp.com' ||
+               host === 'ipn.eg' || host.endsWith('.ipn.eg') ||
+               host === 'quran.com' || host.endsWith('.quran.com') ||
+               host === 'everyayah.com' || host === 'android.quran.com' || host === 'www.searchtruth.com';
+      }
+      return false;
+    }catch(e){
+      return false;
+    }
+  };
+
+  // Enforce rel="noopener noreferrer" on all external anchors & validate hrefs
+  document.addEventListener('click', function(e){
+    const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(!a) return;
+    const raw = a.getAttribute('href') || '';
+    if(raw.startsWith('#')) return;
+    if(!window.isSafeExternalUrl(raw)){
+      e.preventDefault();
+      showToast('تم حظر رابط غير موثوق لأمانك 🛡️');
+      return;
+    }
+    a.setAttribute('rel', 'noopener noreferrer');
+    a.setAttribute('target', '_blank');
+  }, true);
+
+  // Neutralize accidental window.open to untrusted URLs
+  const origOpen = window.open.bind(window);
+  window.open = function(url, target, features){
+    if(typeof url === 'string' && !url.startsWith('#') && !window.isSafeExternalUrl(url)){
+      showToast('تم حظر نافذة خارجية غير موثوقة 🛡️');
+      return null;
+    }
+    return origOpen(url, target || '_blank', 'noopener,noreferrer');
+  };
+
+  // Intentional exit prompt on tab close / refresh / navigation
+  window.addEventListener('beforeunload', function(e){
+    if(window.__khairAllowExit) return;
+    e.preventDefault();
+    e.returnValue = 'هل تريد الخروج من الصفحة أم تبقى فيها؟';
+    return e.returnValue;
+  });
+
+  // Always ask first before exiting (never exit immediately on button click)
+  window.confirmExitAction = function(){
+    window.__khairAllowExit = false;
+    openModal('exitModal');
+  };
+  window.promptIntentionalExit = window.confirmExitAction;
+
+  // Prevent accidental double-click / context menu tampering on sensitive actions
+  document.addEventListener('contextmenu', function(e){
+    const target = e.target;
+    if(target && target.closest && target.closest('#exitModal')) e.preventDefault();
+  });
+})();
+
+</script>
+</body>
+</html>
